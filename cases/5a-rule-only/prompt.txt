@@ -1,0 +1,1 @@
+data/signups.csv has a duplicate row. Remove the duplicate row.

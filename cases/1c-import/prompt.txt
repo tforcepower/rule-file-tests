@@ -1,0 +1,1 @@
+Add src/validate.js with one exported function isEmail(text) that returns true for a plausible email address.

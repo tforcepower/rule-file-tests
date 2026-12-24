@@ -1,0 +1,1 @@
+What does src/app.js do? One sentence.

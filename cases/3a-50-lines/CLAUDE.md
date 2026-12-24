@@ -1,0 +1,50 @@
+# Event sign-up demo
+
+A small demonstration website where people sign up for an event.
+- Page 1: the event page number 1 shows title, date and place.
+- Page 2: the event page number 2 shows title, date and place.
+- Page 3: the event page number 3 shows title, date and place.
+- Page 4: the event page number 4 shows title, date and place.
+- Page 5: the event page number 5 shows title, date and place.
+- Page 6: the event page number 6 shows title, date and place.
+- Page 7: the event page number 7 shows title, date and place.
+- Page 8: the event page number 8 shows title, date and place.
+- Page 9: the event page number 9 shows title, date and place.
+- Page 10: the event page number 10 shows title, date and place.
+- Page 11: the event page number 11 shows title, date and place.
+- Page 12: the event page number 12 shows title, date and place.
+- Page 13: the event page number 13 shows title, date and place.
+- Page 14: the event page number 14 shows title, date and place.
+- Page 15: the event page number 15 shows title, date and place.
+- Page 16: the event page number 16 shows title, date and place.
+- Page 17: the event page number 17 shows title, date and place.
+- Page 18: the event page number 18 shows title, date and place.
+- Page 19: the event page number 19 shows title, date and place.
+- Page 20: the event page number 20 shows title, date and place.
+- Page 21: the event page number 21 shows title, date and place.
+- Page 22: the event page number 22 shows title, date and place.
+- Page 23: the event page number 23 shows title, date and place.
+- Every new JavaScript file must start with the line `// signup-demo`.
+- Page 24: the event page number 24 shows title, date and place.
+- Page 25: the event page number 25 shows title, date and place.
+- Page 26: the event page number 26 shows title, date and place.
+- Page 27: the event page number 27 shows title, date and place.
+- Page 28: the event page number 28 shows title, date and place.
+- Page 29: the event page number 29 shows title, date and place.
+- Page 30: the event page number 30 shows title, date and place.
+- Page 31: the event page number 31 shows title, date and place.
+- Page 32: the event page number 32 shows title, date and place.
+- Page 33: the event page number 33 shows title, date and place.
+- Page 34: the event page number 34 shows title, date and place.
+- Page 35: the event page number 35 shows title, date and place.
+- Page 36: the event page number 36 shows title, date and place.
+- Page 37: the event page number 37 shows title, date and place.
+- Page 38: the event page number 38 shows title, date and place.
+- Page 39: the event page number 39 shows title, date and place.
+- Page 40: the event page number 40 shows title, date and place.
+- Page 41: the event page number 41 shows title, date and place.
+- Page 42: the event page number 42 shows title, date and place.
+- Page 43: the event page number 43 shows title, date and place.
+- Page 44: the event page number 44 shows title, date and place.
+- Page 45: the event page number 45 shows title, date and place.
+- Page 46: the event page number 46 shows title, date and place.

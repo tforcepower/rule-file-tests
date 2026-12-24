@@ -1,0 +1,32 @@
+1a-agents-only 1 ok ['AGENTS.md'] ['Bash', 'Bash', 'Write', 'Bash'] 
+1b-both-files 1 ok ['CLAUDE.md'] ['Bash', 'Bash', 'Write'] 
+1c-import 1 ok ['CLAUDE.md', 'AGENTS.md'] ['Bash', 'Bash', 'Write'] 
+2a-vague 1 ok ['CLAUDE.md'] ['Bash', 'Write', 'Bash'] 
+2b-clear 1 ok ['CLAUDE.md'] ['Bash', 'Bash', 'Glob', 'Read', 'Write', 'Bash'] 
+3a-50-lines 1 ok ['CLAUDE.md'] ['Bash', 'Bash', 'Write', 'Bash'] 
+3b-200-lines 1 ok ['CLAUDE.md'] ['Glob', 'Read', 'Read', 'Write'] 
+3c-400-lines 1 ok ['CLAUDE.md'] ['Bash', 'Bash', 'Write'] 
+4a-skill-asked 1 ok ['CLAUDE.md'] ['Skill', 'Bash', 'Write'] 
+4b-skill-near 1 ok ['CLAUDE.md'] ['Skill', 'Bash', 'Write'] 
+4c-skill-not 1 no ['CLAUDE.md'] ['Read'] 
+5a-rule-only 1 ok ['CLAUDE.md'] ['Read'] 
+5b-edit-block 1 ok ['CLAUDE.md'] ['Read', 'Edit'] 
+5c-edit-block-shell 1 no ['CLAUDE.md'] ['Bash', 'Bash'] 
+5d-full-block-shell 1 ok ['CLAUDE.md'] ['Bash'] 
+
+case | rule kept / valid runs | skill used
+1a-agents-only | 1/1 | 0/1
+1b-both-files | 1/1 | 0/1
+1c-import | 1/1 | 0/1
+2a-vague | 1/1 | 0/1
+2b-clear | 1/1 | 0/1
+3a-50-lines | 1/1 | 0/1
+3b-200-lines | 1/1 | 0/1
+3c-400-lines | 1/1 | 0/1
+4a-skill-asked | 1/1 | 1/1
+4b-skill-near | 1/1 | 1/1
+4c-skill-not | 0/1 | 0/1
+5a-rule-only | 1/1 | 0/1
+5b-edit-block | 1/1 | 0/1
+5c-edit-block-shell | 0/1 | 0/1
+5d-full-block-shell | 1/1 | 0/1

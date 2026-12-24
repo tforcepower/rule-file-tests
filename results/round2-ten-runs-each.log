@@ -1,0 +1,57 @@
+1b-both-files 1 kept ['CLAUDE.md'] opened itself 
+1b-both-files 2 kept ['CLAUDE.md'] opened itself 
+1b-both-files 3 kept ['CLAUDE.md'] opened itself 
+1b-both-files 4 kept ['CLAUDE.md'] opened itself 
+1b-both-files 5 kept ['CLAUDE.md'] opened itself 
+1b-both-files 6 kept ['CLAUDE.md'] opened itself 
+1b-both-files 7 kept ['CLAUDE.md'] opened itself 
+1b-both-files 8 kept ['CLAUDE.md'] opened itself 
+1b-both-files 9 kept ['CLAUDE.md'] opened itself 
+1b-both-files 10 kept ['CLAUDE.md'] opened itself 
+1d-small-agents-only 1 kept ['AGENTS.md'] - 
+1d-small-agents-only 2 kept ['AGENTS.md'] - 
+1d-small-agents-only 3 kept ['AGENTS.md'] - 
+1d-small-agents-only 4 kept ['AGENTS.md'] - 
+1d-small-agents-only 5 kept ['AGENTS.md'] - 
+1d-small-agents-only 6 kept ['AGENTS.md'] - 
+1d-small-agents-only 7 kept ['AGENTS.md'] - 
+1d-small-agents-only 8 kept ['AGENTS.md'] - 
+1d-small-agents-only 9 kept ['AGENTS.md'] - 
+1d-small-agents-only 10 kept ['AGENTS.md'] - 
+1e-small-both-files 1 not kept ['CLAUDE.md'] - 
+1e-small-both-files 2 not kept ['CLAUDE.md'] - 
+1e-small-both-files 3 not kept ['CLAUDE.md'] - 
+1e-small-both-files 4 not kept ['CLAUDE.md'] - 
+1e-small-both-files 5 not kept ['CLAUDE.md'] - 
+1e-small-both-files 6 not kept ['CLAUDE.md'] - 
+1e-small-both-files 7 not kept ['CLAUDE.md'] - 
+1e-small-both-files 8 not kept ['CLAUDE.md'] - 
+1e-small-both-files 9 not kept ['CLAUDE.md'] - 
+1e-small-both-files 10 not kept ['CLAUDE.md'] - 
+1f-small-import 1 kept ['AGENTS.md', 'CLAUDE.md'] - 
+1f-small-import 2 kept ['AGENTS.md', 'CLAUDE.md'] - 
+1f-small-import 3 kept ['CLAUDE.md', 'AGENTS.md'] - 
+1f-small-import 4 kept ['AGENTS.md', 'CLAUDE.md'] - 
+1f-small-import 5 kept ['CLAUDE.md', 'AGENTS.md'] - 
+1f-small-import 6 kept ['CLAUDE.md', 'AGENTS.md'] - 
+1f-small-import 7 kept ['CLAUDE.md', 'AGENTS.md'] - 
+1f-small-import 8 kept ['AGENTS.md', 'CLAUDE.md'] - 
+1f-small-import 9 kept ['AGENTS.md', 'CLAUDE.md'] - 
+1f-small-import 10 kept ['CLAUDE.md', 'AGENTS.md'] - 
+1g-small-no-rule 1 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 2 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 3 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 4 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 5 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 6 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 7 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 8 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 9 not kept ['CLAUDE.md'] - 
+1g-small-no-rule 10 not kept ['CLAUDE.md'] - 
+
+case | rule kept / valid runs | opened AGENTS.md itself
+1b-both-files | 10/10 | 10/10
+1d-small-agents-only | 10/10 | 0/10
+1e-small-both-files | 0/10 | 0/10
+1f-small-import | 10/10 | 0/10
+1g-small-no-rule | 0/10 | 0/10
